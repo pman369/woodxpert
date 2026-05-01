@@ -83,22 +83,22 @@ export default function About() {
                     </div>
                 </div>
 
-                <div className="mt-24 pt-12 border-t border-white/10 flex flex-col md:flex-row justify-between items-center gap-12 grayscale opacity-40">
+                <div className="mt-24 pt-12 border-t border-white/10 grid grid-cols-2 md:grid-cols-4 gap-12 grayscale opacity-40">
                     <div className="flex flex-col items-center md:items-start text-center md:text-left">
-                        <span className="text-3xl font-heading mb-1 tracking-tighter">Established</span>
-                        <span className="text-[10px] uppercase font-bold tracking-[0.4em] text-cta">Since 2012</span>
+                        <span className="text-2xl sm:text-3xl font-heading mb-1 tracking-tighter">Established</span>
+                        <span className="text-[8px] sm:text-[10px] uppercase font-bold tracking-[0.4em] text-cta">Since 2012</span>
                     </div>
                     <div className="flex flex-col items-center md:items-start text-center md:text-left">
-                        <span className="text-3xl font-heading mb-1 tracking-tighter">15k+ Sq. Ft.</span>
-                        <span className="text-[10px] uppercase font-bold tracking-[0.4em] text-cta">Workshop Space</span>
+                        <span className="text-2xl sm:text-3xl font-heading mb-1 tracking-tighter">15k+ Sq. Ft.</span>
+                        <span className="text-[8px] sm:text-[10px] uppercase font-bold tracking-[0.4em] text-cta">Workshop Space</span>
                     </div>
                     <div className="flex flex-col items-center md:items-start text-center md:text-left">
-                        <span className="text-3xl font-heading mb-1 tracking-tighter">1,200+</span>
-                        <span className="text-[10px] uppercase font-bold tracking-[0.4em] text-cta">Global Shipments</span>
+                        <span className="text-2xl sm:text-3xl font-heading mb-1 tracking-tighter">1,200+</span>
+                        <span className="text-[8px] sm:text-[10px] uppercase font-bold tracking-[0.4em] text-cta">Global Shipments</span>
                     </div>
                     <div className="flex flex-col items-center md:items-start text-center md:text-left">
-                        <span className="text-3xl font-heading mb-1 tracking-tighter">240+</span>
-                        <span className="text-[10px] uppercase font-bold tracking-[0.4em] text-cta">Artisans & Engineers</span>
+                        <span className="text-2xl sm:text-3xl font-heading mb-1 tracking-tighter">240+</span>
+                        <span className="text-[8px] sm:text-[10px] uppercase font-bold tracking-[0.4em] text-cta">Artisans & Engineers</span>
                     </div>
                 </div>
             </div>

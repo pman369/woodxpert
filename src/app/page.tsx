@@ -33,22 +33,22 @@ export default function LandingPage() {
     <main className="min-h-screen bg-background text-foreground">
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 bg-background/90 backdrop-blur-md border-b border-primary/5">
-        <div className="container mx-auto px-4 h-20 flex items-center justify-between">
-          <BrandLogo className="scale-90" />
+        <div className="container mx-auto px-4 h-28 sm:h-40 flex items-center justify-between">
+          <BrandLogo className="origin-left" />
 
           <div className="hidden lg:flex items-center gap-10">
             {["Collections", "Custom Build", "Gallery", "Interiors", "About", "Contact"].map((item) => (
               <a
                 key={item}
                 href={`#${item.toLowerCase().replace(" ", "-")}`}
-                className="text-sm font-heading font-medium tracking-widest uppercase hover:text-cta transition-colors"
+                className="text-base font-heading font-medium tracking-widest uppercase hover:text-cta transition-colors"
               >
                 {item}
               </a>
             ))}
           </div>
 
-          <div className="flex items-center gap-6">
+          <div className="flex items-center gap-2 sm:gap-6">
             <button className="p-2 hover:text-cta transition-colors">
               <Search className="w-5 h-5" />
             </button>
@@ -65,7 +65,7 @@ export default function LandingPage() {
         </div>
       </nav>
 
-      <div className="pt-20">
+      <div className="pt-28 sm:pt-40">
         <Hero onOpenQuote={() => setIsQuoteModalOpen(true)} />
         <GlobalDeliveryBanner />
         <TechnicalValidation />
@@ -110,35 +110,35 @@ export default function LandingPage() {
                 </p>
               </div>
               <div>
-                <h4 className="font-heading font-bold mb-8 uppercase tracking-widest text-xs text-cta">Global Presence</h4>
-                <ul className="space-y-4 text-sm text-white/60 font-body">
+                <h4 className="font-heading font-bold mb-8 uppercase tracking-widest text-sm text-cta">Global Presence</h4>
+                <ul className="space-y-4 text-base text-white/60 font-body">
                   <li>Lagos, Nigeria</li>
                   <li>Accra, Ghana</li>
                 </ul>
               </div>
               <div>
-                <h4 className="font-heading font-bold mb-8 uppercase tracking-widest text-xs text-cta">Contact</h4>
-                <div className="space-y-8 text-sm text-white/60 font-body">
+                <h4 className="font-heading font-bold mb-8 uppercase tracking-widest text-sm text-cta">Contact</h4>
+                <div className="space-y-8 text-base text-white/60 font-body">
 
                   {/* Lagos Block */}
                   <div>
-                    <h5 className="text-white font-heading font-bold text-xs uppercase tracking-widest mb-4">Lagos, Nigeria</h5>
+                    <h5 className="text-white font-heading font-bold text-sm uppercase tracking-widest mb-4">Lagos, Nigeria</h5>
                     <div className="space-y-2">
                       <p className="font-bold text-white/80">Contact Information</p>
-                      <p className="flex gap-2">
-                        <span className="w-20 pl-0">Phone:</span>
+                      <p className="flex flex-col sm:flex-row sm:gap-2">
+                        <span className="w-24 pl-0 text-white/40">Phone:</span>
                         <a href="tel:+2348163637593" className="hover:text-cta transition-colors text-white/80">+234 816 363 7593</a>
                       </p>
-                      <p className="flex gap-2">
-                        <span className="w-20">WhatsApp:</span>
+                      <p className="flex flex-col sm:flex-row sm:gap-2">
+                        <span className="w-24 text-white/40">WhatsApp:</span>
                         <a href="https://wa.me/2348094473113" target="_blank" rel="noopener noreferrer" className="hover:text-cta transition-colors text-white/80">+234 809 447 3113</a>
                       </p>
-                      <p className="flex gap-2">
-                        <span className="w-20">Email:</span>
-                        <a href="mailto:info@woodxpertinteriors.com" className="hover:text-cta transition-colors text-white/80">info@woodxpertinteriors.com</a>
+                      <p className="flex flex-col sm:flex-row sm:gap-2">
+                        <span className="w-24 text-white/40">Email:</span>
+                        <a href="mailto:info@woodxpertinteriors.com" className="hover:text-cta transition-colors text-white/80 truncate">info@woodxpertinteriors.com</a>
                       </p>
-                      <p className="flex gap-2 items-start">
-                        <span className="w-20 shrink-0">Address:</span>
+                      <p className="flex flex-col sm:flex-row sm:gap-2 items-start">
+                        <span className="w-24 shrink-0 text-white/40">Address:</span>
                         <span className="text-white/60">No.22 Unity Avenue Bako Estate, Ikorodu Road, Lagos</span>
                       </p>
                     </div>
@@ -146,23 +146,23 @@ export default function LandingPage() {
 
                   {/* Accra Block */}
                   <div>
-                    <h5 className="text-white font-heading font-bold text-xs uppercase tracking-widest mb-4">Accra, Ghana</h5>
+                    <h5 className="text-white font-heading font-bold text-sm uppercase tracking-widest mb-4">Accra, Ghana</h5>
                     <div className="space-y-2">
                       <p className="font-bold text-white/80">Contact Information</p>
-                      <p className="flex gap-2">
-                        <span className="w-20">Phone:</span>
+                      <p className="flex flex-col sm:flex-row sm:gap-2">
+                        <span className="w-24 text-white/40">Phone:</span>
                         <a href="tel:+233533683652" className="hover:text-cta transition-colors text-white/80">+233 533 683 652</a>
                       </p>
-                      <p className="flex gap-2">
-                        <span className="w-20">WhatsApp:</span>
+                      <p className="flex flex-col sm:flex-row sm:gap-2">
+                        <span className="w-20 text-white/40">WhatsApp:</span>
                         <a href="https://wa.me/233545742311" target="_blank" rel="noopener noreferrer" className="hover:text-cta transition-colors text-white/80">+233 545 742 311</a>
                       </p>
-                      <p className="flex gap-2">
-                        <span className="w-20">Email:</span>
-                        <a href="mailto:info@woodxpertinteriors.com" className="hover:text-cta transition-colors text-white/80">info@woodxpertinteriors.com</a>
+                      <p className="flex flex-col sm:flex-row sm:gap-2">
+                        <span className="w-20 text-white/40">Email:</span>
+                        <a href="mailto:info@woodxpertinteriors.com" className="hover:text-cta transition-colors text-white/80 truncate">info@woodxpertinteriors.com</a>
                       </p>
-                      <p className="flex gap-2 items-start">
-                        <span className="w-20 shrink-0">Address:</span>
+                      <p className="flex flex-col sm:flex-row sm:gap-2 items-start">
+                        <span className="w-20 shrink-0 text-white/40">Address:</span>
                         <span className="text-white/60">37 Tigernut Street, Dome Pillar 2, Accra - Ghana</span>
                       </p>
                     </div>

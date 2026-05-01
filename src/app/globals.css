@@ -49,6 +49,14 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: hidden;
+  font-size: 18px; /* High-end readability increase from base 16px */
+}
+
+@media (min-width: 640px) {
+  html {
+    font-size: 20px; /* Scaling up for desktop */
+  }
 }
 
 ::selection {
@@ -62,6 +70,9 @@ body {
   font-family: var(--font-body), sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  width: 100%;
+  line-height: 1.6; /* Improved vertical rhythm */
 }
 
 h1,
@@ -73,6 +84,20 @@ h6 {
   font-family: var(--font-heading), serif;
   font-weight: 700;
   color: var(--color-primary);
+  line-height: 1.2;
+}
+
+h1 { font-size: 3.5rem; }
+h2 { font-size: 2.75rem; }
+h3 { font-size: 2.25rem; }
+h4 { font-size: 1.75rem; }
+h5 { font-size: 1.5rem; }
+h6 { font-size: 1.25rem; }
+
+@media (max-width: 640px) {
+  h1 { font-size: 2.5rem; }
+  h2 { font-size: 2rem; }
+  h3 { font-size: 1.75rem; }
 }
 
 .custom-scrollbar::-webkit-scrollbar {

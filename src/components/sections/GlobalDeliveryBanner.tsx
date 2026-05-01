@@ -10,17 +10,17 @@ export default function GlobalDeliveryBanner() {
                 <div className="flex gap-10 whitespace-nowrap animate-scroll hover:[animation-play-state:paused] min-w-full">
                     {/* Content Block 1 */}
                     <div className="flex gap-10 items-center">
-                        <span className="text-xs uppercase tracking-[0.3em] font-heading font-bold text-cta flex items-center gap-2">
-                            <span className="w-2 h-2 bg-cta rounded-full animate-pulse" />
+                        <span className="text-sm uppercase tracking-[0.3em] font-heading font-bold text-cta flex items-center gap-2">
+                            <span className="w-2.5 h-2.5 bg-cta rounded-full animate-pulse" />
                             Global Delivery
                         </span>
                         <div className="flex gap-8 items-center">
                             {regions.map((region) => (
                                 <React.Fragment key={region}>
-                                    <span className="text-sm font-body tracking-wider hover:text-cta cursor-default transition-colors py-2 px-1 text-white/80">
+                                    <span className="text-base font-body tracking-wider hover:text-cta cursor-default transition-colors py-2 px-1 text-white/80">
                                         {region}
                                     </span>
-                                    <div className="w-1.5 h-1.5 bg-cta/30 rounded-full" />
+                                    <div className="w-2 h-2 bg-cta/30 rounded-full" />
                                 </React.Fragment>
                             ))}
                         </div>
@@ -28,17 +28,17 @@ export default function GlobalDeliveryBanner() {
 
                     {/* Content Block 2 (Duplicate for loop) */}
                     <div className="flex gap-10 items-center" aria-hidden="true">
-                        <span className="text-xs uppercase tracking-[0.3em] font-heading font-bold text-cta flex items-center gap-2">
-                            <span className="w-2 h-2 bg-cta rounded-full animate-pulse" />
+                        <span className="text-sm uppercase tracking-[0.3em] font-heading font-bold text-cta flex items-center gap-2">
+                            <span className="w-2.5 h-2.5 bg-cta rounded-full animate-pulse" />
                             Global Delivery
                         </span>
                         <div className="flex gap-8 items-center">
                             {regions.map((region) => (
                                 <React.Fragment key={`${region}-duplicate`}>
-                                    <span className="text-sm font-body tracking-wider hover:text-cta cursor-default transition-colors py-2 px-1 text-white/80">
+                                    <span className="text-base font-body tracking-wider hover:text-cta cursor-default transition-colors py-2 px-1 text-white/80">
                                         {region}
                                     </span>
-                                    <div className="w-1.5 h-1.5 bg-cta/30 rounded-full" />
+                                    <div className="w-2 h-2 bg-cta/30 rounded-full" />
                                 </React.Fragment>
                             ))}
                         </div>

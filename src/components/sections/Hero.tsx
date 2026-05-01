@@ -26,12 +26,12 @@ export default function Hero({ onOpenQuote }: HeroProps) {
                 <div className="max-w-4xl">
                     {/* Brand Logo removed to avoid duplication with Navbar */}
 
-                    <h1 className="text-5xl md:text-7xl lg:text-8xl font-heading text-primary leading-[1.05] mb-10 tracking-tighter opacity-0 animate-[fadeIn_1s_ease-out_forwards]">
+                    <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-heading text-primary leading-[1.05] mb-10 tracking-tighter opacity-0 animate-[fadeIn_1s_ease-out_forwards]">
                         Precision Crafted <br />
                         <span className="text-cta">For a Global Market.</span>
                     </h1>
 
-                    <p className="text-xl md:text-2xl font-body text-primary/80 mb-12 max-w-2xl leading-relaxed opacity-0 animate-[fadeIn_1s_ease-out_0.3s_forwards]">
+                    <p className="text-lg md:text-2xl font-body text-primary/80 mb-12 max-w-2xl leading-relaxed opacity-0 animate-[fadeIn_1s_ease-out_0.3s_forwards]">
                         Designed in Africa. Built for the World. Delivering export-grade woodwork engineered to international tolerances.
                     </p>
 
@@ -53,10 +53,10 @@ export default function Hero({ onOpenQuote }: HeroProps) {
                     </div>
 
                     <div className="mt-20 flex gap-12 items-center grayscale opacity-50">
-                        <span className="text-xs uppercase tracking-[0.2em] font-heading font-bold text-cta">Featured Projects:</span>
-                        <span className="text-sm font-body">Dubai Offices</span>
-                        <span className="text-sm font-body">London Residences</span>
-                        <span className="text-sm font-body">Lagos HQ</span>
+                        <span className="text-sm uppercase tracking-[0.2em] font-heading font-bold text-cta">Featured Projects:</span>
+                        <span className="text-base font-body">Dubai Offices</span>
+                        <span className="text-base font-body">London Residences</span>
+                        <span className="text-base font-body">Lagos HQ</span>
                     </div>
                 </div>
             </div>

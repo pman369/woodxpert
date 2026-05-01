@@ -42,20 +42,20 @@ export default function Collections({ onOpenCaseStudy }: CollectionsProps) {
             <div className="container mx-auto px-4">
                 <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
                     <div className="max-w-2xl">
-                        <span className="text-xs uppercase tracking-[0.4em] text-cta font-heading font-bold mb-4 block">
+                        <span className="text-sm uppercase tracking-[0.4em] text-cta font-heading font-bold mb-4 block">
                             Global Collections
                         </span>
-                        <h2 className="text-4xl md:text-5xl lg:text-6xl font-heading text-primary leading-tight">
+                        <h2 className="font-heading text-primary leading-tight">
                             Curated Styles for <br className="hidden md:block" /> International Living.
                         </h2>
                     </div>
-                    <p className="text-primary/70 font-body max-w-sm">
+                    <p className="text-primary/70 font-body max-w-sm text-lg">
                         Each collection is engineered to withstand diverse climates while maintaining
                         the uncompromising aesthetic of modern luxury.
                     </p>
                 </div>
 
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-8 lg:gap-12">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-16">
                     {collections.map((item) => (
                         <div key={item.title} className="group cursor-pointer" onClick={() => onOpenCaseStudy(item)}>
                             <div className="relative aspect-16/10 overflow-hidden bg-white mb-6 shadow-sm hover:shadow-xl transition-all duration-700 ease-out">
@@ -73,13 +73,13 @@ export default function Collections({ onOpenCaseStudy }: CollectionsProps) {
 
                             <div className="flex justify-between items-start">
                                 <div>
-                                    <span className="text-[10px] uppercase tracking-[0.3em] text-cta font-heading font-bold mb-2 block border-l-2 border-transparent group-hover:border-cta pl-0 group-hover:pl-3 transition-all duration-300">
+                                    <span className="text-[12px] uppercase tracking-[0.3em] text-cta font-heading font-bold mb-3 block border-l-2 border-transparent group-hover:border-cta pl-0 group-hover:pl-3 transition-all duration-300">
                                         {item.category}
                                     </span>
-                                    <h3 className="text-2xl font-heading text-primary mb-2 group-hover:text-cta transition-colors duration-300">
+                                    <h3 className="text-3xl font-heading text-primary mb-3 group-hover:text-cta transition-colors duration-300">
                                         {item.title}
                                     </h3>
-                                    <p className="text-primary/60 font-body text-sm leading-relaxed max-w-xs group-hover:text-primary/80 transition-colors">
+                                    <p className="text-primary/60 font-body text-base leading-relaxed max-w-sm group-hover:text-primary/80 transition-colors">
                                         {item.desc}
                                     </p>
                                 </div>

@@ -102,7 +102,7 @@ export default function CustomBuild() {
                             rigorous validation, and cognitive assembly patterns.
                         </p>
 
-                        <div className="grid grid-cols-2 gap-8 mb-12">
+                        <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 sm:gap-8 mb-12">
                             <div>
                                 <h4 className="text-xs uppercase tracking-widest text-white/40 mb-2 font-heading">Avg. Latency</h4>
                                 <p className="text-2xl font-heading text-white">242ms</p>
@@ -130,11 +130,11 @@ export default function CustomBuild() {
                         {/* Glow Effect */}
                         <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[120%] h-[120%] bg-cta/10 blur-[120px] rounded-full pointer-events-none" />
 
-                        <div className="bg-[#111] rounded-xl border border-white/10 p-8 relative z-10 shadow-2xl">
+                        <div className="bg-[#111] rounded-xl border border-white/10 p-4 sm:p-8 relative z-10 shadow-2xl">
                             {/* Processor Stage Map */}
-                            <div className="flex justify-between mb-12 relative">
+                            <div className="flex justify-between mb-12 relative overflow-x-auto sm:overflow-visible pb-4 sm:pb-0 px-2 sm:px-0">
                                 {/* Connecting Line */}
-                                <div className="absolute top-6 left-0 w-full h-px bg-white/10" />
+                                <div className="absolute top-6 left-0 min-w-full sm:w-full h-px bg-white/10" />
                                 <div
                                     className="absolute top-6 left-0 h-px bg-cta transition-all duration-500"
                                     style={{ width: `${progress}%` }}
@@ -146,13 +146,13 @@ export default function CustomBuild() {
                                     const isCompleted = logs.some(l => l.stage === s.type);
 
                                     return (
-                                        <div key={s.type} className="relative z-10 flex flex-col items-center">
-                                            <div className={`w-12 h-12 rounded-lg flex items-center justify-center transition-all duration-300 ${isActive ? 'bg-cta text-white scale-110 shadow-[0_0_20px_rgba(212,175,55,0.4)]' :
+                                        <div key={s.type} className="relative z-10 flex flex-col items-center min-w-[60px] sm:min-w-0">
+                                            <div className={`w-10 h-10 sm:w-12 sm:h-12 rounded-lg flex items-center justify-center transition-all duration-300 ${isActive ? 'bg-cta text-white scale-110 shadow-[0_0_20px_rgba(212,175,55,0.4)]' :
                                                 isCompleted ? 'bg-cta/20 text-cta' : 'bg-white/5 text-white/20'
                                                 }`}>
-                                                <Icon className="w-6 h-6" />
+                                                <Icon className="w-5 h-5 sm:w-6 sm:h-6" />
                                             </div>
-                                            <span className={`text-[8px] uppercase tracking-tighter mt-3 font-bold transition-colors ${isActive ? 'text-white' : 'text-white/20'
+                                            <span className={`text-[7px] sm:text-[8px] uppercase tracking-tighter mt-3 font-bold transition-colors ${isActive ? 'text-white' : 'text-white/20'
                                                 }`}>
                                                 {s.type}
                                             </span>

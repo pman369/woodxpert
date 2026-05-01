@@ -17,12 +17,12 @@ export default function BrandLogo({ className = "", showText = true, inverted = 
     return (
         <div className={`flex items-center gap-6 ${className}`}>
             {/* Round Brand Mark */}
-            <div className="relative w-20 h-20 shrink-0">
+            <div className="relative w-20 h-20 sm:w-32 sm:h-32 shrink-0 transition-transform duration-500 hover:scale-105">
                 <svg
                     viewBox="0 0 100 100"
                     fill="none"
                     xmlns="http://www.w3.org/2000/svg"
-                    className="w-full h-full drop-shadow-md"
+                    className="w-full h-full drop-shadow-xl"
                 >
                     {/* Outer Gold Ring */}
                     <circle cx="50" cy="50" r="48" fill={accentColor} />
@@ -61,8 +61,8 @@ export default function BrandLogo({ className = "", showText = true, inverted = 
                         y="82"
                         textAnchor="middle"
                         fill="white"
-                        fontSize="4"
-                        className="font-heading font-bold uppercase tracking-widest"
+                        fontSize="4.5"
+                        className="font-heading font-bold uppercase tracking-[0.2em]"
                     >
                         Your comfort is our pride
                     </text>
@@ -72,11 +72,11 @@ export default function BrandLogo({ className = "", showText = true, inverted = 
             {/* Logotype */}
             {showText && (
                 <div className="flex flex-col">
-                    <div className={`font-heading text-3xl font-black tracking-tighter ${textColor} leading-none flex flex-col`}>
+                    <div className={`font-heading text-3xl sm:text-5xl font-black tracking-tighter ${textColor} leading-none flex flex-col`}>
                         <span>WOODXPERT</span>
                         <span className="text-cta">INTERIORS</span>
                     </div>
-                    <span className={`font-heading text-[10px] uppercase tracking-[0.6em] ${subTextColor} mt-2 font-bold`}>
+                    <span className={`font-heading text-[12px] sm:text-[14px] uppercase tracking-[0.6em] ${subTextColor} mt-1 sm:mt-2 font-bold`}>
                         NAIJA LTD
                     </span>
                 </div>

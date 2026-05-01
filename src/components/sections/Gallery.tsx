@@ -226,7 +226,7 @@ export default function Gallery() {
                 </div>
 
                 {/* Gallery Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 md:gap-6 auto-rows-[200px] md:auto-rows-[250px]">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4 md:gap-6 auto-rows-[250px] md:auto-rows-[250px]">
                     {filteredImages.map((image, index) => {
                         // Determine grid spanning based on index and filter
                         let spanClass = "lg:col-span-3 lg:row-span-1"; // Default
@@ -320,14 +320,14 @@ export default function Gallery() {
                         />
 
                         {/* Lightbox Caption */}
-                        <div className="absolute -bottom-20 left-0 w-full text-center">
+                        <div className="absolute bottom-0 left-0 w-full p-6 text-center bg-gradient-to-t from-black via-black/80 to-transparent">
                             <span className="text-cta text-[10px] uppercase tracking-[0.3em] font-heading mb-1 block">
                                 {selectedImage.category}
                             </span>
-                            <h4 className="text-white text-2xl font-heading mb-2">
+                            <h4 className="text-white text-lg sm:text-2xl font-heading mb-2">
                                 {selectedImage.title}
                             </h4>
-                            <p className="text-white/40 text-sm font-body max-w-lg mx-auto">
+                            <p className="text-white/40 text-xs sm:text-sm font-body max-w-lg mx-auto line-clamp-2">
                                 {selectedImage.alt}
                             </p>
                         </div>

@@ -26,7 +26,7 @@ export default function MobileMenu({ isOpen, onClose }: MobileMenuProps) {
                 <div className="flex flex-col h-full">
                     {/* Header */}
                     <div className="flex items-center justify-between p-6 border-b border-primary/5">
-                        <BrandLogo className="scale-75" />
+                        <BrandLogo showText={false} />
                         <button onClick={onClose} className="p-2 text-primary/40 hover:text-primary transition-colors">
                             <X className="w-6 h-6" />
                         </button>
